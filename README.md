@@ -1,2 +1,2 @@
 # PinyinComposer
-# This is a tiny kit helps Chinese beginners learn pinyin easier.
+# This is a tiny kit helps beginners learn Chinese pinyin easier.
